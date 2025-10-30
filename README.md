@@ -1,4 +1,4 @@
-# Ezwin Log Extractor - Web Version
+# CrackerMain Log Extractor - Web Version
 
 Modern ve profesyonel tasarımlı web tabanlı log ayıklayıcı uygulaması. TXT dosyalarından belirli servislere ait hesapları (kullanıcıadı:şifre veya eposta:şifre formatında) otomatik olarak ayıklar.
 
@@ -75,3 +75,4 @@ site/
 ## Geliştirme
 
 Bu web versiyonu, orijinal Python GUI uygulamasının tüm özelliklerini modern web teknolojileri ile sunar. Responsive tasarım sayesinde hem masaüstü hem de mobil cihazlarda mükemmel çalışır.
+
